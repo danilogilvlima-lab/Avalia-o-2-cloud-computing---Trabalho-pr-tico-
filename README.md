@@ -1,0 +1,1 @@
+# Avalia-o-2-cloud-computing---Trabalho-pr-tico-
